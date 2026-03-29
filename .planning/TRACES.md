@@ -11,6 +11,7 @@
 | 2 | PASS | 0 | 2m30s | sonnet | 5900 | Patterns + glider gun, 5 tests, TDD clean |
 | 3 | PASS | 0 | 3m20s | sonnet | 12100 | Renderer, 13 tests, duck typing, no grid import |
 | 4 | PASS | 0 | 3m45s | sonnet | 6800 | Controls, 27 tests, FPS cycling, event processing |
+| 5 | PASS | 0 | 1m30s | sonnet | 4100 | Main rewrite + cols/rows props + 99% coverage |
 <!-- TODO: Populated by trace-logger.sh -->
 
 ### Failures
@@ -27,3 +28,6 @@
 |-------|---------|-------|-------|
 | spec | 0.35 | Loosely connected | 12 reqs, ~23/66 cross-refs counting ACs |
 | plan | 0.54 | Over-coupled | 8 tasks, 3 waves, 15/28 edges — high but appropriate for refactor |
+| execute | 0.70 | Well integrated | 4/5 modules connected via main, duck typing, 99% coverage |
+| review | 0.85 | Cohesive | 5/5 patterns consistent: naming, hints, docstrings, imports, error handling |
+| verify | 0.85 | Emergent | 7/7 acceptance criteria met, all cross-module behaviors confirmed |
