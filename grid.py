@@ -153,3 +153,23 @@ class Grid:
             Generation count (number of ticks)
         """
         return self._generation
+    
+    @property
+    def cols(self) -> int:
+        """
+        Get number of columns
+        
+        Returns:
+            Number of columns in grid
+        """
+        return self._cols
+    
+    @property
+    def rows(self) -> int:
+        """
+        Get number of rows
+        
+        Returns:
+            Number of rows in grid
+        """
+        return self._rows
